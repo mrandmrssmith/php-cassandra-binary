@@ -37,7 +37,7 @@ class DataStream {
 	 */
 	protected function read($length) {
 		if ($this->length < $length) {
-			throw new \Exception('Reading while at end of stream');
+			throw new \Exception('Reading while at end of stream'.$this->length.'-'.$length.':'.$this->data);
 		}
 		$output = substr($this->data, 0, $length);
 		$this->data = substr($this->data, $length);
