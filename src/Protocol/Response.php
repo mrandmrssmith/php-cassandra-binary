@@ -128,7 +128,7 @@ class Response {
 						'consistency' => $stream->readInt(),
 						'node' => $stream->readInt(),
 						'replica' => $stream->readInt(),
-						'writeType' => $stream->readString()
+						'writeType' => 'blablabla'
 					], true);
 					return "Write_timeout. Error data: {$errorData}";
 				},
