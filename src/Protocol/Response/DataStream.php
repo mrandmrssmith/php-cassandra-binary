@@ -126,7 +126,7 @@ class DataStream {
 			if ($i == 4 || $i == 6 || $i == 8 || $i == 10) {
 				$uuid .= '-';
 			}
-			$uuid .= str_pad(dechex(ord($data{$i})), 2, '0', STR_PAD_LEFT);
+			$uuid .= str_pad(dechex(ord($data[$i])), 2, '0', STR_PAD_LEFT);
 		}
 
 		return $uuid;
